@@ -9,7 +9,7 @@ Full-stack engineer in Los Angeles. I build AI products with Next.js, TypeScript
 - [github-issues-chatbot](https://github.com/jarrettch/github-issues-chatbot): RAG over the Vercel AI SDK's GitHub issues, with a Claude Haiku query planner and a GPT-4o-mini urgency classifier.
 - [clearpath](https://github.com/jarrettch/clearpath): a 24-hour hackathon app. A Claude chat intake on the Vercel AI SDK tells people whether their record may qualify for expungement or sealing.
 
-I also used to organize NodeSchool LA and the js.la meetup, with lunch.js still going.
+I also used to organize NodeSchool LA and the js.la meetup.
 
 [LinkedIn](https://linkedin.com/in/jarrettch)
 
